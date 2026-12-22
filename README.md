@@ -53,6 +53,10 @@ ffmpeg -framerate 60 -i frames/f_%05d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p 
 
 The shot list, camera moves and ball path are in the `direct()` function in `index.html`.
 
+## License
+
+The original project code is released under the [MIT License](LICENSE). Third-party dependencies and assets are governed by their respective licenses.
+
 ## Known limits
 
 - Only the fingers collide. The forearm and palm can pass through the table or the torso.
